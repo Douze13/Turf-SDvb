@@ -1,0 +1,19 @@
+PROJET ANDROID : TURF SDvb
+Package : com.monsite.monapp
+Modèle IA : gemini-2.5-flash
+
+STRUCTURE INCLUSE :
+- settings.gradle
+- build.gradle
+- gradle.properties
+- app/build.gradle
+- app/src/main/AndroidManifest.xml
+- app/src/main/java/com/monsite/monapp/MainActivity.java
+- app/src/main/assets/index.html
+- .github/workflows/build-apk.yml
+- LISEZ-MOI.txt
+
+COMPILATION SUR GITHUB ACTIONS :
+1. Déposez tous ces fichiers à la racine de votre dépôt GitHub (en conservant les dossiers .github et app).
+2. Ouvrez l'onglet "Actions" de votre dépôt, sélectionnez "Build Android APK" et cliquez sur "Run workflow".
+3. Téléchargez l'artefact "APK-TURF_SDvb" une fois la compilation terminée.
